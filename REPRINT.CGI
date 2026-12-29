@@ -54,8 +54,7 @@ if ($mode eq "find") { &find; }
 &header;
 	print <<"EOF";
 <TT>
-Geography Reprint Database ; 
-Certos Acontecimentos Sao Predestinados A Acontecer 
+Reprint Database ; Certos Acontecimentos Sao Predestinados A Acontecer 
 <FORM METHOD="post" ACTION="$script">
    <INPUT TYPE="text" NAME="keyword" size="30" VALUE="$h_word$sepa" $form_css>
    <INPUT TYPE="submit" NAME="submit" VALUE="Submit" $form_css>
